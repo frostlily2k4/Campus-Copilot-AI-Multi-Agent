@@ -46,8 +46,11 @@ This project was developed as part of the **Kaggle AI Agents: Intensive Vibe Cod
 * Python Dotenv
 
 ---
+## 🏗️ System Architecture
 
-## 🏗 Architecture
+![Architecture](images/architecture.png)
+
+## workflow
 
 User
 
